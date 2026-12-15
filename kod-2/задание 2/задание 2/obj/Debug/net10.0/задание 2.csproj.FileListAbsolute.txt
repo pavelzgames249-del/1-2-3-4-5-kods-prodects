@@ -1,0 +1,16 @@
+C:\Users\PC\Desktop\Partfolio-2\course-1\homeworks\ДЗ-------\DZ-KODS-8-ПРОЕТНАЯ РАБОТА\kod-1\задание 2\задание 2\bin\Debug\net10.0\задание 2.exe
+C:\Users\PC\Desktop\Partfolio-2\course-1\homeworks\ДЗ-------\DZ-KODS-8-ПРОЕТНАЯ РАБОТА\kod-1\задание 2\задание 2\bin\Debug\net10.0\задание 2.deps.json
+C:\Users\PC\Desktop\Partfolio-2\course-1\homeworks\ДЗ-------\DZ-KODS-8-ПРОЕТНАЯ РАБОТА\kod-1\задание 2\задание 2\bin\Debug\net10.0\задание 2.runtimeconfig.json
+C:\Users\PC\Desktop\Partfolio-2\course-1\homeworks\ДЗ-------\DZ-KODS-8-ПРОЕТНАЯ РАБОТА\kod-1\задание 2\задание 2\bin\Debug\net10.0\задание 2.runtimeconfig.dev.json
+C:\Users\PC\Desktop\Partfolio-2\course-1\homeworks\ДЗ-------\DZ-KODS-8-ПРОЕТНАЯ РАБОТА\kod-1\задание 2\задание 2\bin\Debug\net10.0\задание 2.dll
+C:\Users\PC\Desktop\Partfolio-2\course-1\homeworks\ДЗ-------\DZ-KODS-8-ПРОЕТНАЯ РАБОТА\kod-1\задание 2\задание 2\bin\Debug\net10.0\задание 2.pdb
+C:\Users\PC\Desktop\Partfolio-2\course-1\homeworks\ДЗ-------\DZ-KODS-8-ПРОЕТНАЯ РАБОТА\kod-1\задание 2\задание 2\obj\Debug\net10.0\задание 2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Desktop\Partfolio-2\course-1\homeworks\ДЗ-------\DZ-KODS-8-ПРОЕТНАЯ РАБОТА\kod-1\задание 2\задание 2\obj\Debug\net10.0\задание 2.AssemblyInfoInputs.cache
+C:\Users\PC\Desktop\Partfolio-2\course-1\homeworks\ДЗ-------\DZ-KODS-8-ПРОЕТНАЯ РАБОТА\kod-1\задание 2\задание 2\obj\Debug\net10.0\задание 2.AssemblyInfo.cs
+C:\Users\PC\Desktop\Partfolio-2\course-1\homeworks\ДЗ-------\DZ-KODS-8-ПРОЕТНАЯ РАБОТА\kod-1\задание 2\задание 2\obj\Debug\net10.0\задание 2.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\Partfolio-2\course-1\homeworks\ДЗ-------\DZ-KODS-8-ПРОЕТНАЯ РАБОТА\kod-1\задание 2\задание 2\obj\Debug\net10.0\задание 2.dll
+C:\Users\PC\Desktop\Partfolio-2\course-1\homeworks\ДЗ-------\DZ-KODS-8-ПРОЕТНАЯ РАБОТА\kod-1\задание 2\задание 2\obj\Debug\net10.0\refint\задание 2.dll
+C:\Users\PC\Desktop\Partfolio-2\course-1\homeworks\ДЗ-------\DZ-KODS-8-ПРОЕТНАЯ РАБОТА\kod-1\задание 2\задание 2\obj\Debug\net10.0\задание 2.pdb
+C:\Users\PC\Desktop\Partfolio-2\course-1\homeworks\ДЗ-------\DZ-KODS-8-ПРОЕТНАЯ РАБОТА\kod-1\задание 2\задание 2\obj\Debug\net10.0\задание 2.genruntimeconfig.cache
+C:\Users\PC\Desktop\Partfolio-2\course-1\homeworks\ДЗ-------\DZ-KODS-8-ПРОЕТНАЯ РАБОТА\kod-1\задание 2\задание 2\obj\Debug\net10.0\ref\задание 2.dll
+C:\Users\PC\Desktop\Partfolio-2\course-1\homeworks\ДЗ-------\DZ-KODS-8-ПРОЕТНАЯ РАБОТА\kod-1\задание 2\задание 2\obj\Debug\net10.0\задание 2.csproj.Up2Date
